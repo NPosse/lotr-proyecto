@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.cdnfonts.com/css/aniron" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>El Señor de los Anillos</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="contenedor nav-container">
+
+        <a href="index.html">
+            <img src="images/logo-anillo.png" alt="El Señor de los Anillos" class="logo">
+        </a>
+
+        <!-- BOTON HAMBURGUESA -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav id="nav-menu">
+            <ul>
+
+                <li class="dropdown">
+                    <a href="index.html" class="dropbtn nav-link active">
+                        Inicio <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="peliculas.html">Películas</a>
+                    </div>
+                </li>
+
+                <li>
+                    <a href="personajes.html" class="nav-link ">
+                        Personajes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="merchandising.html" class="nav-link">
+                        Merchandising
+                    </a>
+                </li>
+
+                <li>
+                    <a href="galeria.html" class="nav-link">
+                        Galería
+                    </a>
+                </li>
+
+                <li>
+                    <a href="resenas.html" class="nav-link">
+                        Reseñas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="nav-link">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+<!-- HERO -->
+   <section id="hero-mapa">
+    <div class="particles"></div>
+    <div class="overlay">
+        <h1 class="titulo-epico">Un anillo para gobernarlos a todos</h1>
+    </div>
+</section>
+
+<!-- BLOQUE 1 (IMAGEN + TEXTO) -->
+<section class="bloque oscuro">
+    <div class="contenedor flex">
+        <div class="texto">
+            <h2>Una historia que te atrapa</h2>
+            <p>
+                Desde la tranquila Comarca hasta las sombras de Mordor, la historia de Frodo es una travesía de sacrificio, amistad y destino.
+                No es solo una película… es una experiencia.
+            </p>
+        </div>
+        <div class="imagen">
+            <img src="images/Momentos/Ultima mirada de Frodo con el anillo.jpg" alt="Frodo">
+        </div>
+    </div>
+</section>
+
+<!-- BLOQUE 2 (INVERTIDO) -->
+<section class="bloque claro">
+    <div class="contenedor flex reverse">
+        <div class="texto">
+            <h2>Una guerra épica</h2>
+            <p>
+                Batallas legendarias, reinos en conflicto y héroes que luchan contra lo imposible.
+                Cada escena te hace sentir parte de la Tierra Media.
+            </p>
+        </div>
+        <div class="imagen">
+            <img src="images/Momentos/La última carga de los Rohirrim.jpg" alt="Batalla">
+        </div>
+    </div>
+</section>
+
+<!-- BLOQUE 3 (NUEVA ZELANDA) -->
+<section class="bloque oscuro">
+    <div class="contenedor flex">
+        <div class="texto">
+            <h2>Un mundo real</h2>
+            <p>
+                Todo este universo fue filmado en los increíbles paisajes de Nueva Zelanda,
+                logrando una ambientación única que parece sacada de otro planeta.
+            </p>
+        </div>
+        <div class="imagen">
+            <img src="images/Momentos/nueva.zelanda.png" alt="Nueva Zelanda">
+        </div>
+    </div>
+</section>
+
+<!-- TRAILER  -->
+<section id="video">
+    <div class="contenedor">
+        <h2>Trailer</h2>
+
+        <iframe width="100%" height="400"
+        src="https://www.youtube.com/embed/V75dMMIW2B4"
+        title="Trailer LOTR"
+        frameborder="0"
+        allowfullscreen>
+        </iframe>
+
+    </div>
+</section>
+
+<!-- MAPA -->
+<section id="mapa">
+    <h2>Ubicación de rodaje</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=New+Zealand&output=embed"
+        loading="lazy">
+    </iframe>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta">
+    <h2>Comenzá tu aventura</h2>
+    <p>Explorá la trilogía completa y sumergite en la Tierra Media</p>
+    <a href="peliculas.html">
+        <button>Ver películas</button>
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <div class="contenedor">
+        <a href="https://www.facebook.com/groups/762988247759122"><img src="images/redes/facebook.png" alt="Facebook"></a>
+        <a href="https://x.com/ElMundoTolkien"><img src="images/redes/x.jpg" alt="X"></a>
+        <a href="https://www.youtube.com/playlist?list=PLg1SZuw9XKCjnYis5UegHKFj88zTl20or"><img src="images/redes/youtube.png" alt="Youtube"></a>
+        <a href="https://www.instagram.com/theringsofpower/?hl=es"><img src="images/redes/instagram.png" alt="Instagram"></a>   
+    </div>
+</footer>
+
+    <div class="copyright">
+        <small>&copy; 2026 <b>Nicolas Posse</b> - Todos los Derechos Reservados.</small>
+    </div>
+
+<div class="music-player">
+
+    <button id="prev-btn">⏮</button>
+
+    <button id="play-btn">▶</button>
+
+    <button id="next-btn">⏭</button>
+
+    <div class="music-info">
+        <span id="song-title">Concerning Hobbits</span>
+    </div>
+
+    <audio id="bg-music"></audio>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+
+</body>
+</html>

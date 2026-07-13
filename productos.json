@@ -1,0 +1,86 @@
+    [
+    {
+        "id": 1,
+        "nombre": "Espada Andúril",
+        "precio": 249999,
+        "descripcion": "Réplica tamaño real de la espada del Rey Aragorn.",
+        "imagen": "images/merchandising/anduril.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Espada Sting",
+        "precio": 169999,
+        "descripcion": "La espada élfica utilizada por Bilbo y Frodo.",
+        "imagen": "images/merchandising/sting.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Casco de Gondor",
+        "precio": 129999,
+        "descripcion": "Réplica metálica del ejército de Gondor.",
+        "imagen": "images/merchandising/casco-gondor.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Escudo de Rohan",
+        "precio": 139999,
+        "descripcion": "Escudo decorativo inspirado en los Rohirrim.",
+        "imagen": "images/merchandising/escudo-rohan.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Capa Élfica",
+        "precio": 89999,
+        "descripcion": "Réplica de la capa entregada por Galadriel.",
+        "imagen": "images/merchandising/capa.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Remera One Ring",
+        "precio": 39999,
+        "descripcion": "Remera premium con la inscripción del Anillo Único.",
+        "imagen": "images/merchandising/remera.jpg"
+    },
+    {
+        "id": 7,
+        "nombre": "Buzo Comunidad",
+        "precio": 69999,
+        "descripcion": "Buzo con el emblema de la Comunidad del Anillo.",
+        "imagen": "images/merchandising/buzo.jpg"
+    },
+    {
+        "id": 8,
+        "nombre": "Anillo Único",
+        "precio": 49999,
+        "descripcion": "Réplica metálica con inscripción élfica.",
+        "imagen": "images/merchandising/anillo.jpg"
+    },
+    {
+        "id": 9,
+        "nombre": "Figura Gandalf",
+        "precio": 119999,
+        "descripcion": "Figura coleccionable edición especial.",
+        "imagen": "images/merchandising/gandalf.jpg"
+    },
+    {
+        "id": 10,
+        "nombre": "Figura Balrog",
+        "precio": 159999,
+        "descripcion": "Figura premium de colección.",
+        "imagen": "images/merchandising/balrog.jpg"
+    },
+    {
+        "id": 11,
+        "nombre": "Mapa Tierra Media",
+        "precio": 29999,
+        "descripcion": "Póster premium tamaño A2.",
+        "imagen": "images/merchandising/mapa.jpg"
+    },
+    {
+        "id": 12,
+        "nombre": "Taza LOTR",
+        "precio": 24999,
+        "descripcion": "Taza cerámica con el símbolo del Anillo.",
+        "imagen": "images/merchandising/taza.jpg"
+    }
+    ]

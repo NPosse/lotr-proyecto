@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.cdnfonts.com/css/aniron" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>El Señor de los Anillos</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="contenedor nav-container">
+
+        <a href="index.html">
+            <img src="images/logo-anillo.png" alt="El Señor de los Anillos" class="logo">
+        </a>
+
+        <!-- BOTON HAMBURGUESA -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav id="nav-menu">
+            <ul>
+
+                <li class="dropdown">
+                    <a href="index.html" class="dropbtn nav-link active">
+                        Inicio <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="peliculas.html">Películas</a>
+                    </div>
+                </li>
+
+                <li>
+                    <a href="personajes.html" class="nav-link ">
+                        Personajes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="merchandising.html" class="nav-link">
+                        Merchandising
+                    </a>
+                </li>
+
+                <li>
+                    <a href="galeria.html" class="nav-link">
+                        Galería
+                    </a>
+                </li>
+
+                <li>
+                    <a href="resenas.html" class="nav-link">
+                        Reseñas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="nav-link">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </div>
+
+</header>
+
+</main>
+
+<section id="hero-peliculas">
+    <div class="particles"></div>
+    <div class="overlay">
+        <h1 class="titulo-epico">La Trilogía Legendaria</h1>
+        <p class="texto-epico">
+            Una historia dividida en tres capítulos inolvidables
+        </p>
+    </div>
+</section>
+
+<section class="peliculas-mejorado">
+<div class="contenedor">
+
+<h2>Trilogía</h2>
+
+<div class="pelis-grid">
+
+<!-- PELI 1 -->
+<div class="peli-card">
+<img src="images/primera.jpg" alt="La Comunidad del Anillo">
+
+<div class="peli-info">
+<h3>La Comunidad del Anillo</h3>
+<p>
+El viaje comienza. Frodo hereda el Anillo Único y debe abandonarlo todo para salvar la Tierra Media.
+</p>
+
+<form target="_blank" action="https://streamimdb.me/embed/movie/tt0120737">
+<button>Ver película</button>
+</form>
+</div>
+</div>
+
+<!-- PELI 2 -->
+<div class="peli-card">
+<img src="images/segunda.jpg" alt="Las Dos Torres">
+
+<div class="peli-info">
+<h3>Las Dos Torres</h3>
+<p> 
+    <br>
+    <br>
+La comunidad se separa y la guerra se intensifica. Nuevas alianzas nacen mientras el enemigo crece.
+</p>
+
+<form target="_blank" action="https://streamimdb.me/embed/movie/tt0167261">
+<button>Ver película</button>
+</form>
+</div>
+</div>
+
+<!-- PELI 3 -->
+<div class="peli-card">
+<img src="images/tercera.jpg" alt="El Retorno del Rey">
+
+<div class="peli-info">
+<h3>El Retorno del Rey</h3>
+<p>
+La batalla final por la Tierra Media. El destino del mundo depende de una última decisión.
+</p>
+
+<form target="_blank" action="https://streamimdb.me/embed/movie/tt0167260">
+<button>Ver película</button>
+</form>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+    <div class="contenedor">
+        <a href="https://www.facebook.com/groups/762988247759122"><img src="images/redes/facebook.png" alt="Facebook"></a>
+        <a href="https://x.com/ElMundoTolkien"><img src="images/redes/x.jpg" alt="X"></a>
+        <a href="https://www.youtube.com/playlist?list=PLg1SZuw9XKCjnYis5UegHKFj88zTl20or"><img src="images/redes/youtube.png" alt="Youtube"></a>
+        <a href="https://www.instagram.com/theringsofpower/?hl=es"><img src="images/redes/instagram.png" alt="Instagram"></a>   
+    </div>
+</footer>
+
+<div class="copyright">
+<small>&copy; 2026 <b>Nicolas Posse</b> - Todos los Derechos Reservados.</small>
+</div>
+
+
+<div class="music-player">
+
+    <button id="prev-btn">⏮</button>
+
+    <button id="play-btn">▶</button>
+
+    <button id="next-btn">⏭</button>
+
+    <div class="music-info">
+        <span id="song-title">Concerning Hobbits</span>
+    </div>
+
+    <audio id="bg-music"></audio>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.cdnfonts.com/css/aniron" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>El Señor de los Anillos</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="contenedor nav-container">
+
+        <a href="index.html">
+            <img src="images/logo-anillo.png" alt="El Señor de los Anillos" class="logo">
+        </a>
+
+        <!-- BOTON HAMBURGUESA -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav id="nav-menu">
+            <ul>
+
+                <li class="dropdown">
+                    <a href="index.html" class="dropbtn nav-link">
+                        Inicio <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="peliculas.html">Películas</a>
+                    </div>
+                </li>
+
+                <li>
+                    <a href="personajes.html" class="nav-link ">
+                        Personajes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="merchandising.html" class="nav-link">
+                        Merchandising
+                    </a>
+                </li>
+
+                <li>
+                    <a href="galeria.html" class="nav-link">
+                        Galería
+                    </a>
+                </li>
+
+                <li>
+                    <a href="resenas.html" class="nav-link">
+                        Reseñas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html" class="nav-link active">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </div>
+
+</header>
+
+</main>
+
+<section id="hero-contacto">
+    <div class="particles"></div>
+    <div class="overlay">
+        <h1 class="titulo-epico">Contacto</h1>
+        <p class="texto-epico">
+            Incluso el camino más largo comienza con un simple paso…
+        </p>
+    </div>
+</section>
+
+
+        <!-- FORM -->
+      <section id="contacto">
+         <div class="contacto-container">
+
+        <div class="contacto-info">
+            <h2>Informacion de Contacto</h2>
+            <p>Si tenés alguna duda o querés saber más sobre el universo de El Señor de los Anillos, escribinos.</p>
+            
+            <p><strong>Email:</strong> nicolasm.posse@gmail.com</p>
+            <p><strong>Ubicación:</strong> Buenos Aires, Argentina</p>
+        </div>
+
+<form id="form-contacto"
+            action="https://formspree.io/f/mnjwvdjz"
+            method="POST"
+            class="contacto-form">
+
+    <input type="text" name="nombre" placeholder="Nombre completo" required>
+
+    <input type="email" name="email" placeholder="Correo electrónico" required>
+
+    <input type="text" name="asunto" placeholder="Asunto">
+
+    <textarea name="mensaje" rows="5" placeholder="Escribí tu mensaje..." required></textarea>
+
+    <button type="submit">Enviar mensaje</button>
+
+</form>
+
+    </div>
+</section>
+        
+
+    </div>
+</section>
+
+</main>
+
+   <footer>
+    <div class="contenedor">
+        <a href="https://www.facebook.com/groups/762988247759122"><img src="images/redes/facebook.png" alt="Facebook"></a>
+        <a href="https://x.com/ElMundoTolkien"><img src="images/redes/x.jpg" alt="X"></a>
+        <a href="https://www.youtube.com/playlist?list=PLg1SZuw9XKCjnYis5UegHKFj88zTl20or"><img src="images/redes/youtube.png" alt="Youtube"></a>
+        <a href="https://www.instagram.com/theringsofpower/?hl=es"><img src="images/redes/instagram.png" alt="Instagram"></a>   
+    </div>
+</footer>
+    <div class="copyright">
+        <small>&copy; 2026 <b>Nicolas Posse</b> - Todos los Derechos Reservados.</small>
+    </div>
+
+
+
+<div class="music-player">
+
+    <button id="prev-btn">⏮</button>
+
+    <button id="play-btn">▶</button>
+
+    <button id="next-btn">⏭</button>
+
+    <div class="music-info">
+        <span id="song-title">Concerning Hobbits</span>
+    </div>
+
+    <audio id="bg-music"></audio>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
